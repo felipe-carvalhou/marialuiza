@@ -17,15 +17,16 @@
   <meta name="theme-color" content="#ffb76b" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Mrs+Saint+Delafield&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,400&family=Pinyon+Script&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&text=%26&display=swap" rel="stylesheet">
   <style>
     /* Painel no visual do convite tropical (pôr do sol) */
     :root{
       --cream:#fff7ef; --paper:#fffdf9; --ink:#3d2318; --suave:#7a5240; --line:#ecc9b3;
       --laranja:#f76707; --rosa:#e64980; --terra:#c2410c;
-      --sunset:linear-gradient(100deg,#ff922b 0%,#f76707 30%,#e64980 75%,#f06595 100%);
+      --sunset:linear-gradient(100deg,#f59f00 0%,#f76707 50%,#e64980 100%);
       --verde:#2f7d55; --verde-bg:#e3f4ea; --cinza:#8a6b60; --cinza-bg:#f3e9e3;
-      --serif:'Bodoni Moda','Didot',Georgia,serif; --sig:'Mrs Saint Delafield',cursive; --sans:'Montserrat',system-ui,sans-serif;
+      --serif:'Cinzel',Georgia,serif; --sig:'Great Vibes','Pinyon Script',cursive; --sans:'Montserrat',system-ui,sans-serif;
     }
     *{box-sizing:border-box;margin:0;padding:0}
     [hidden]{display:none !important}
@@ -34,7 +35,7 @@
 
     /* topo: pôr do sol, igual à capa do convite */
     .topo{position:relative;overflow:hidden;text-align:center;color:#fff;padding:calc(34px + env(safe-area-inset-top)) 18px 34px;
-      background:linear-gradient(180deg,#ffd98a 0%,#ffb76b 26%,#ff8f5e 48%,#f97a7f 60%,#e9688a 72%,#c24c78 100%)}
+      background:linear-gradient(180deg,#ffd36e 0%,#ffa552 50%,#f0759a 100%)}
     .topo::before{content:"";position:absolute;left:50%;top:56%;width:220px;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);
       background:radial-gradient(circle,#fff8e1 0%,rgba(255,233,168,.75) 38%,rgba(255,214,140,0) 70%);pointer-events:none}
     .topo > *{position:relative}
@@ -78,7 +79,7 @@
     .selo.nao{background:var(--cinza-bg);color:var(--cinza)}
     .linha2{margin-top:6px;display:flex;gap:14px;font-size:12.5px;color:var(--suave)}
     .linha2 b{color:var(--terra)}
-    .recado{margin-top:10px;padding:10px 12px;border-radius:12px;background:#fff1e2;font-family:var(--serif);font-style:italic;font-size:.98rem;line-height:1.5;color:var(--ink)}
+    .recado{margin-top:10px;padding:10px 12px;border-radius:12px;background:#fff1e2;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.08rem;line-height:1.5;color:var(--ink)}
 
     .vazio,.erro,.carregando{margin-top:30px;text-align:center;font-size:14px;color:var(--suave);line-height:1.6}
     .erro{color:#b3263f}
